@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pydantic-ai-pandas"
+version = "0.0.0"
+description = "Pydantic AI integration with pandas (stub)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "wachawo", email = "kpbico6ou@gmail.com" },
+]
+keywords = ["pydantic", "ai", "pandas"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/wachawo/pydantic-ai-toolkits"
+Repository = "https://github.com/wachawo/pydantic-ai-toolkits"
+Issues = "https://github.com/wachawo/pydantic-ai-toolkits/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pydantic_ai_pandas"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/pydantic_ai_pandas",
+    "README.md",
+    "pyproject.toml",
+]
